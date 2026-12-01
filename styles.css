@@ -34,8 +34,8 @@ nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px 35px;
-    padding: 18px;
+    gap: 15px 35px;
+    padding: 20px;
 }
 
 nav ul {
@@ -52,7 +52,7 @@ nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    font-size: 1rem;
+    font-size: 1.35rem;
 }
 
 nav a:hover {
